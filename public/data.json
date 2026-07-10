@@ -82,6 +82,12 @@
       "description": "A clean, production-ready PHP Model-View-Controller (MVC) architectural template designed to speed up structural backend workflows.",
       "technologies": ["PHP", "MySQL", "Bootstrap"],
       "github_repository": "https://github.com/evanalifian/php-boilerplate"
+    },
+    {
+      "project_name": "cnsl-post",
+      "description": "A simple - alternative social media.",
+      "technologies": ["PHP", "MySQL", "Bootstrap"],
+      "github_repository": "https://github.com/evanalifian/cnsl-post"
     }
   ],
   "contacts": [
