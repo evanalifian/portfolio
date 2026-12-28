@@ -41,8 +41,8 @@ export const footerGroups = [
     heading: "Email",
     items: [
       {
-        name: "Email address",
-        url: "evanalifian@gmail.com",
+        name: "evanalifian@gmail.com",
+        url: "mailto:evanalifian@gmail.com",
       },
     ],
   },

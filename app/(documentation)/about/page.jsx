@@ -173,7 +173,7 @@ export default function AboutPage() {
           <span className='mr-2 text-brand'>#</span>Certificate
         </a>
       </h2>
-      <div className='bg-[repeating-linear-gradient(315deg,#ffffff14_0_1px,transparent_1px_10px)] mb-4 flex aspect-[4/3] max-w-md items-center justify-center rounded-lg border border-line text-sm text-subtle'>
+      <div className='bg-[repeating-linear-gradient(315deg,#ffffff14_0_1px,transparent_1px_10px)] mb-4 flex aspect-4/3 max-w-md items-center justify-center rounded-lg border border-line text-sm text-subtle'>
         Certificate image
       </div>
       <div className='mb-7'>
@@ -204,7 +204,7 @@ export default function AboutPage() {
         <a
           href='cv.pdf'
           download='CV-Evan-Alifian.pdf'
-          className='rounded-lg border border-line px-5 py-2.5 text-center text-sm font-semibold hover:border-[#FF4433]'>
+          className='rounded-lg border border-line px-5 py-2.5 text-center text-sm font-semibold hover:border-brand'>
           Download CV
         </a>
       </div>
