@@ -47,3 +47,44 @@ export const footerGroups = [
     ],
   },
 ];
+
+export const sidebarNavGroups = [
+  {
+    heading: "About",
+    items: [
+      {
+        name: "Bio",
+        url: "/about#bio",
+      },
+      {
+        name: "Technical Skills",
+        url: "/about#technical-skills",
+      },
+      {
+        name: "Education",
+        url: "/about#education",
+      },
+      {
+        name: "Experiences",
+        url: "/about#experiences",
+      },
+      {
+        name: "Certificates",
+        url: "/about#certificates",
+      },
+      {
+        name: "CV",
+        url: "/about#cv",
+      },
+    ],
+  },
+  {
+    heading: "Projects",
+    items: [
+      {
+        name: "Portfolio",
+        url: "/projects/portfolio"
+      }
+    ]
+  }
+];
