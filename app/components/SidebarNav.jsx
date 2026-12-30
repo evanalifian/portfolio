@@ -27,7 +27,7 @@ export default function SidebarNav() {
   }, [pathname]);
 
   return (
-    <aside className='text-sm md:sticky md:top-20 md:self-start'>
+    <aside className='text-sm md:sticky md:top-26.5 md:self-start'>
       {sidebarNavGroups.map((group) => (
         <Collapsible
           key={group.heading}
