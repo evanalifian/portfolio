@@ -136,7 +136,7 @@ export const aboutData = {
       {
         school: "Universitas Trunojoyo Madura",
         major: "Informatics Engineering",
-        period: "2024 – Present",
+        period: "2024 - Present",
         points: [
           "Focusing on web development and Information Retrieval.",
           "Studying algorithms, data structures, databases, and software engineering.",
@@ -146,7 +146,7 @@ export const aboutData = {
       {
         school: "SMK Negeri 2 Bangkalan",
         major: "Software Engineering",
-        period: "2021 – 2024",
+        period: "2021 - 2024",
         points: [
           "Learned web programming fundamentals with HTML, CSS, and JavaScript.",
           "Learned object-oriented programming with PHP and databases with MySQL.",
@@ -154,14 +154,15 @@ export const aboutData = {
       },
     ],
   },
+
   experiences: {
     id: "experiences",
     title: "Experiences",
     items: [
       {
-        role: "Co-Core Team – Academic In Charge",
+        role: "Co-Core Team - Academic In Charge",
         organization: "GDGoC Universitas Trunojoyo Madura",
-        period: "Oct 2026 – Present",
+        period: "Oct 2026 - Present",
         points: [
           "Coordinate and manage division members in planning and running academic activities.",
           "Guide members in developing relevant topics and learning materials that follow technology trends.",
@@ -170,9 +171,9 @@ export const aboutData = {
         ],
       },
       {
-        role: "Core Team – Academic In Charge",
+        role: "Core Team - Academic In Charge",
         organization: "GDGoC Universitas Trunojoyo Madura",
-        period: "Oct 2025 – Nov 2026",
+        period: "Oct 2025 - Nov 2026",
         points: [
           "Prepared Web Development learning materials, especially Frontend Development.",
           "Delivered material through workshops and learning sessions.",
@@ -182,7 +183,7 @@ export const aboutData = {
       {
         role: "Lab Assistant",
         organization: "WargaLab",
-        period: "Aug 2025 – Dec 2026",
+        period: "Aug 2025 - Dec 2026",
         points: [
           "Prepared lab materials for Programming Algorithms and Web Programming Fundamentals.",
           "Taught, mentored, and assessed students during lab sessions.",
@@ -192,7 +193,7 @@ export const aboutData = {
       {
         role: "Frontend Developer",
         organization: "Fiesto Informatika Surabaya",
-        period: "Jul 2023 – Feb 2024",
+        period: "Jul 2023 - Feb 2024",
         points: [
           "Developed a web-based villa reservation invoice app.",
           "Developed a food and beverage ordering app integrated with a payment gateway.",
@@ -202,20 +203,61 @@ export const aboutData = {
       },
     ],
   },
+
   certificates: {
     id: "certificates",
     title: "Certificates",
     items: [
+      {
+        name: "Practicum Assistant - Web Application Development",
+        issuer:
+          "Department of Informatics Engineering, Universitas Trunojoyo Madura",
+        date: "Sep 1 - Dec 14, 2026",
+        credentialId: "B/6324/UN46.3.4/PK.01.07/2026",
+        description:
+          "Completed duties as a practicum assistant for the Web Application Development practicum.",
+        image: "/certificates/web_practicum.png",
+      },
+      {
+        name: "WargaLab Membership",
+        issuer:
+          "Department of Informatics Engineering, Universitas Trunojoyo Madura",
+        date: "Jul 2025 - Dec 2026",
+        credentialId: "B/6323/UN46.3.4/PK.01.07/2026",
+        description:
+          "Completed membership with Warga Lab Informatics Engineering.",
+        image: "/certificates/wargalab_2026.png",
+      },
+      {
+        name: "Core Team - Academic In Charge",
+        issuer:
+          "Google Developer Groups on Campus, Universitas Trunojoyo Madura",
+        date: "Academic Year 2025 - 2026",
+        description:
+          "Certificate of Acknowledgement for successfully serving as a Core Team member in the Academic In Charge division.",
+        image: "/certificates/academic_in_charge.png",
+      },
+      {
+        name: "Practicum Assistant - Web Programming Fundamentals",
+        issuer:
+          "Department of Informatics Engineering, Universitas Trunojoyo Madura",
+        date: "Mar 2 - May 29, 2026",
+        credentialId: "B/2749/UN46.3.4/PK.01.04/2026",
+        description:
+          "Completed duties as a practicum assistant for the Web Programming Fundamentals practicum.",
+        image: "/certificates/basic_web_practicum.png",
+      },
       {
         name: "Junior Web Programmer",
         issuer: "BNSP through LSP Teknologi Digital",
         date: "May 2026",
         description:
           "Competency certification in website development, covering user interface implementation, structured programming, data structures, debugging, and coding best practices.",
-        image: "", // e.g. "/certificates/junior-web-programmer.jpg"
+        image: "/certificates/bnsp.png",
       },
     ],
   },
+
   cv: {
     id: "cv",
     title: "CV",

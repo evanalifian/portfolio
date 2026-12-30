@@ -1,8 +1,20 @@
+import createMDX from "@next/mdx";
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
   cacheComponents: true,
   partialPrefetching: true,
+
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "vercel.com",
+        pathname: "/**",
+      },
+    ],
+  },
+
   turbopack: {
     rules: {
       "*.css": {
@@ -11,6 +23,16 @@ const nextConfig = {
       },
     },
   },
+
+  pageExtensions: ["js", "jsx", "md", "mdx", "ts", "tsx"],
 };
 
-export default nextConfig;
+const withMDX = createMDX({
+  extension: /\.(md|mdx)$/,
+
+  options: {
+    rehypePlugins: ["rehype-slug"],
+  },
+});
+
+export default withMDX(nextConfig);
